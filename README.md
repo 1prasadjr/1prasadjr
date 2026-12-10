@@ -18,7 +18,7 @@
 <div align="left">
   <h3>
     <samp>
-      Javascript &nbsp; Typescript &nbsp; Python &nbsp; ReactJS &nbsp; NodeJS &nbsp; Langchain &nbsp; RestAPI &nbsp; PostgreSQL &nbsp; Vector DB &nbsp; AWS &nbsp; GCP &nbsp; Vercel &nbsp; Git
+      Javascript &nbsp; Typescript &nbsp; Java &nbsp; Python &nbsp; ReactJS &nbsp; NodeJS &nbsp; Langchain &nbsp; RestAPI &nbsp; PostgreSQL &nbsp; Vector DB &nbsp; AWS &nbsp; GCP &nbsp; Vercel &nbsp; Git
     </samp>
   </h3>
 </div>
